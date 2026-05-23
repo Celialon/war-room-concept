@@ -161,7 +161,10 @@ The structure above is a starting template — sections should be added, removed
   README.md            # her own notes on how to run it
 ```
 
-Run with: `python3 war-room.py && open war-room.html`
+Run with:
+- **macOS:** `python3 war-room.py && open war-room.html`
+- **Windows:** `python3 war-room.py && start war-room.html`
+- **Linux:** `python3 war-room.py && xdg-open war-room.html`
 
 ---
 
